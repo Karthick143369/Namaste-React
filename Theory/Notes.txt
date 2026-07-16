@@ -1,0 +1,112 @@
+
+=>ASYNC VS AWAIT
+📝 Normal <script>
+Stops HTML parsing, downloads the JavaScript, executes it, and then continues parsing the HTML.
+Can slow down page loading because the browser waits for the script.
+Use only when the script must run immediately.
+📝 async
+Downloads the script in the background while HTML continues loading.
+Executes the script immediately after downloading, even if HTML isn't finished parsing.
+Best for independent scripts like analytics, ads, or tracking.
+📝 defer
+Downloads the script in the background while HTML continues loading.
+Waits until the HTML is fully parsed before executing the script.
+Best for your website's main JavaScript because it preserves script order and ensures the DOM is ready.
+🚀 One-line shortcut to remember
+Normal → Stop → Download → Execute → Continue
+Async → Download while reading → Execute immediately when ready
+Defer → Download while reading → Execute after HTML is fully loaded
+
+=>WHAT IS EMMIT?
+Simple Explanation
+Emmet is a shortcut tool that helps developers write HTML and CSS much faster.
+
+Instead of writing:
+<div>
+    <ul>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ul>
+</div>
+
+=>DIFFERENCE BETWEEN LIBIRARY AND FRAMEWORK
+Simple Explanation
+Imagine you're building a house.
+Library
+A library is like a toolbox.
+You decide:
+when to use the hammer
+when to use the screwdriver
+You control everything.
+*Example:React
+
+Framework
+A framework is like a house blueprint.
+It tells you:
+where the bedroom goes
+where the kitchen goes
+You follow its structure.
+*Example:Angular
+
+
+What is CDN?
+Simple Explanation
+
+=>CDN = Content Delivery Network
+Imagine Netflix.
+Instead of storing one movie in one city,
+they store copies worldwide.
+Why do we use CDN?
+Faster loading
+No installation required
+Easy to start learning
+Good for small projects
+
+*React is named because the UI reacts to data changes.
+
+=>What is crossorigin in a script tag?
+*Example
+<script
+src="https://unpkg.com/react@18/umd/react.development.js"
+crossorigin>
+</script>
+Simple Explanation
+Sometimes the browser downloads JavaScript from another website.
+*Example
+Your website
+↓
+React CDN
+↓
+Different domain
+This is called a cross-origin request.
+
+=>DIFFERENCE BETWEEN REACT AND REACTDOM.
+Think of building a house.
+React
+React is the architect.
+It knowsComponents,Hooks,State,Props
+But it doesn't know where to display them.
+ReactDOM
+ReactDOM is the construction worker.
+It takes React components and displays them inside the browser.
+
+=>Difference between react.development.js and react.production.js
+Development
+Used during development and debugging.
+Includes warnings and detailed error messages that are not in production.
+Larger and slower than the production build.
+Production
+Used in live applications.
+
+One-Line Memory Trick
+1)Emmet	-> Shortcut tool for writing HTML/CSS faster.
+2)Library -> You control the flow (React).
+3)Framework -> 	Framework controls the flow (Angular).
+4)CDN -> Loads files from the nearest server for speed.
+5)React name meaning -> UI reacts to data changes.
+6)crossorigin -> Safely loads resources from another domain.
+7)React.development	-> Builds UI logic.
+8)ReactDOM	-> Renders UI into the browser.
+9)Development JS -> Debugging with warnings.
+10)Production JS -> Optimized, faster, no warnings.
