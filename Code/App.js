@@ -1,52 +1,43 @@
-const heading = React.createElement(
+import React from "react";
+import ReactDom from "react-dom/client";
+
+//CORE REACT ELEMENT
+let reactElement = React.createElement(
   "h1",
-  { id: "heading", newid: "headingNew" },
-  "Hellow world from React",
+  { id: "heading" },
+  "hello from core react element",
 );
 
-const root = ReactDOM.createRoot(document.getElementById("root"));
+//JSX
 
-//if we console it gives an object.
-console.log(heading);
+//inorder to put the next line of code we need to use "()" brackets.
+//then only babel can understand this much is jsx.
+//jsx uses camelcase
 
-//What happens here is render convert the object heading to a html component.
-//ReactElemnt(object) => HTML(Browser understand).
-root.render(heading);
-
-/**
- * Let's create something like this
- * 
- * 
-<div id="parent">
-  <div id="child1">
-    <h1>Heading 1</h1>
-    <h2>Heading 2</h2>
-  </div>
-
-  <div id="child2">
-    <h1>Heading 1</h1>
-    <h2>Heading 2</h2>
-  </div>
-
-</div>
- *
- */
-
-const parent = React.createElement(
-  "div",
-  { id: "parent" },
-  React.createElement("div", { id: "child1" }),
-  [
-    React.createElement("h1", {}, "Heading1"),
-    React.createElement("h1", {}, "Heading2"),
-  ],
-  React.createElement("div", { id: "child2" }),
-  [
-    React.createElement("h1", {}, "Heading1"),
-    React.createElement("h1", {}, "Heading2"),
-  ],
+//React normal jsx
+const heading = <h1>heading jsx</h1>;
+//within ()
+const jsxHeader = (
+  <h1 id="heading" className="heading" tabIndex={"1"}>
+    Hello from jsx
+  </h1>
 );
 
-root.render(parent);
+//React functioncal component in different ways
+const HeadingComponent = () => <h1>React component is here!</h1>;
+const HeadingComponent2 = () => <h1>React component 2 is here!</h1>;
+const HeadingComponent3 = () => {
+  return <h1>React component 3 is here!</h1>;
+};
 
+//COMPONENT COMPOSITION
+// (component inside component is component compostion)
+const HeadingComponent4 = () => (
+  <div id="container">
+    <HeadingComponent3 />
+    <h1 className="componet4">React component 4 is here!</h1>
+  </div>
+);
 
+const root = ReactDom.createRoot(document.getElementById("root"));
+root.render(<HeadingComponent4 />);

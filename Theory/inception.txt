@@ -110,3 +110,61 @@ One-Line Memory Trick
 8)ReactDOM	-> Renders UI into the browser.
 9)Development JS -> Debugging with warnings.
 10)Production JS -> Optimized, faster, no warnings.
+
+
+CODE
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+
+const heading = React.createElement(
+  "h1",
+  { id: "heading", newid: "headingNew" },
+  "Hellow world from React",
+);
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+
+//if we console it gives an object.
+console.log(heading);
+
+//What happens here is render convert the object heading to a html component.
+//ReactElemnt(object) => HTML(Browser understand).
+//It replaces not append.
+root.render(heading);
+
+/**
+ * Let's create something like this
+ * 
+ * 
+<div id="parent">
+  <div id="child1">
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+  </div>
+
+  <div id="child2">
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+  </div>
+
+</div>
+ *
+ */
+
+const parent = React.createElement(
+  "div",
+  { id: "parent" },
+  React.createElement("div", { id: "child1" }),
+  [
+    React.createElement("h1", {}, "Namaste React from "),
+    React.createElement("h1", {}, "Akshay saini by karthikeyan"),
+  ],
+  React.createElement("div", { id: "child2" }),
+  [
+    React.createElement("h1", {}, "Marc 1"),
+    React.createElement("h1", {}, "Let's do it ;)"),
+  ],
+);
+
+root.render(parent);

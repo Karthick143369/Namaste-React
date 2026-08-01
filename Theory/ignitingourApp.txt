@@ -1,0 +1,53 @@
+Quick Summary
+NPM	- Package manager used to install JavaScript libraries.
+Parcel	- Bundler that builds and optimises web applications.
+.parcel-cache - Stores cached build data to make rebuilds faster.
+npx	- Runs a package without installing it globally.
+dependencies - 	Packages required when the app runs.
+devDependencies	- Packages needed only during development.
+Tree Shaking	- 	Removes unused code from the final bundle.
+HMR	- Updates changed modules instantly without a full page reload.
+.gitignore	- Lists files and folders Git should ignore.
+package.json - 	Project configuration and dependency list.
+package-lock.json - 	Records the exact installed package versions.
+node_modules - 	Folder containing installed packages and their dependencies.
+dist - 	Production-ready output generated after building the project.
+browserslist - 	Defines which browsers your project should support.
+
+
+=>What is Hot Module Replacement (HMR)?
+Normally
+You change one line.
+You refresh the browser.
+Everything reloads.
+With HMR
+You save the file.
+Parcel immediately updates only the changed module.
+No manual refresh needed.
+
+=>Parcel's Superpowers
+Zero Configuration
+Hot Module Replacement (HMR)
+Tree Shaking
+Fast Caching
+Production Optimisation
+
+Other Parcel features include:
+Minification
+Image optimisation
+Code splitting
+Source maps
+File watching
+Automatic browser refresh
+
+=>package.json and package-lock.json
+Easy way to remember
+package.json
+↓
+Shopping List
+
+package-lock.json
+↓
+Shopping Bill
+*The shopping list says what you want.
+*The bill records exactly what you bought.
